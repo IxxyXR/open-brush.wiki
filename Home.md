@@ -10,6 +10,10 @@
 
 ### What does it do? 
 
+![Polyhedra Tool](images/polyhedra_tool.png)
+
+![Custom Symmetry](images/custom_symmetry.png)
+
 Mainly two related things: 
 
 1. Adds a polyhedra tool that can create a wide variety of polyhedra and grid patterns using brush strokes
