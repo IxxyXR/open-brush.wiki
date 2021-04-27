@@ -31,13 +31,44 @@ Download a build for your headset from the link above and unzip it. You can run 
 4. The "A" button or trackpad left click will cycle through various snapping angles. Try setting it to 90 to draw shapes level with the ground plane
 5. The panel that opens when you first clicked the button let's you select various shape.
 
-### Known Issues
+### Known Issues with the polyhedra tool
 
 1. There's nothing to stop you creating extremely complex shapes that might slow everything down
 2. Undo currently only does an undo per stroke so you'll be clicking a lot to undo complex objects. Instead use the select tool to select the whole shape and toss it away to delete it
 3. There's currently no colour controls but you can use the standard recolor tool on your shapes.
 4. Snapping is a bit unpredictable sometimes
-5. Choosing
+5. Choosing a new brush takes you back into free paint mode. You need to select the polyhedra tool every time you change brushes.
+6. Scene scale and brush size interact in a slightly confusing way.
+
+### How do I use the new symmetry mode?
+
+1. The button is on the bottom right of the Experimental tools panel. Use the same panel you used with the polyhedra tool to change the shape that controls the symmetry strokes.
+2. The symmetry mode only affects normal paint strokes. You can't currently use symmetry to create multiple copies of the polyhedra tool.
+3. You can grab the symmetry widget and change it's position and orientation.
+
+### Known Issues with the custom symmetry mode
+
+1. It's possible to create very complex sketches very quickly. 
+2. There's no control over the color variation of the symmetry strokes.
+3. You can't scale the grids. Instead scale your scene
+
+## How do I get help
+
+Come over to the Open Brush Discord: https://discord.com/invite/fS69VdFXpk and chat to me ( andybak#5425 ).
+
+I'm on UK time (currently UTC+1) but I check in fairly regularly. 
+
+### Can I see it in action?
+
+Here's an earlier version of the polyhedra tool: https://www.youtube.com/watch?v=HRrJWFB11IU
+
+Here's a video with terrible audio showing the symmetry tool: https://www.youtube.com/watch?v=Lnf6mS8xNIg and another without any audio: https://www.youtube.com/watch?v=xrsxaVxNMvY
+
+Yeah. I really need to do better videos. Please share anything you make that I can use to show off the features.
+
+
+
+
 
 
 
