@@ -3,14 +3,10 @@
 ## Experimental Build 1: Symmetry
 
 
-[Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2587784848/artifacts/56494810) 
-
-[Windows (SteamVR) alternative](https://drive.google.com/file/d/1nC2EsV0LSYTaShjla-scFsvoAYvl2pgc/view?usp=sharing)
-
-
-[Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2587784848/artifacts/56494806)
-
-[Oculus Quest alternative](https://drive.google.com/file/d/1NXncdjCXqFXJdNCI3cjfOX1lS6FYJLW8/view?usp=sharing)
+* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2587784848/artifacts/56494810) 
+* [Windows (SteamVR) alternative link](https://drive.google.com/file/d/1nC2EsV0LSYTaShjla-scFsvoAYvl2pgc/view?usp=sharing)
+* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2587784848/artifacts/56494806)
+* [Oculus Quest alternative link](https://drive.google.com/file/d/1NXncdjCXqFXJdNCI3cjfOX1lS6FYJLW8/view?usp=sharing)
 
 
 ### What does it do? 
