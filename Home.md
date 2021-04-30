@@ -3,10 +3,8 @@
 ## Experimental Build 1: Symmetry
 
 
-* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2587784848/artifacts/56494810) 
-* [Windows (SteamVR) alternative link](https://drive.google.com/file/d/1nC2EsV0LSYTaShjla-scFsvoAYvl2pgc/view?usp=sharing)
-* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2587784848/artifacts/56494806)
-* [Oculus Quest alternative link](https://drive.google.com/file/d/1NXncdjCXqFXJdNCI3cjfOX1lS6FYJLW8/view?usp=sharing)
+* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/releases/download/v0.2.0/AndyB.Symmetry.Brush.zip.-.SteamVR.-.2021-04-30.zip) 
+* [Oculus Quest](https://github.com/IxxyXR/open-brush/releases/download/v0.2.0/AndyB.Symmetry.Brush.zip.-.Oculus.Quest.-.2021-04-30.zip)
 
 
 ### What does it do? 
@@ -39,11 +37,9 @@ Download a build for your headset from the link above and unzip it. You can run 
 ### Known Issues with the polyhedra tool
 
 1. There's nothing to stop you creating extremely complex shapes that might slow everything down
-2. Undo currently only does an undo per stroke so you'll be clicking a lot to undo complex objects. Instead use the select tool to select the whole shape and toss it away to delete it
-3. There's currently no colour controls but you can use the standard recolor tool on your shapes.
-4. Snapping is a bit unpredictable sometimes
-5. Choosing a new brush takes you back into free paint mode. You need to select the polyhedra tool every time you change brushes.
-6. Scene scale and brush size interact in a slightly confusing way.
+2. There's currently no colour controls but you can use the standard recolor tool on your shapes.
+3. Snapping is a bit unpredictable sometimesree paint mode. You need to select the polyhedra tool every time you change brushes.
+4. Scene scale and brush size interact in a slightly confusing way.
 
 ### How do I use the new symmetry mode?
 
