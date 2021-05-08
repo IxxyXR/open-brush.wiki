@@ -33,6 +33,7 @@ Download a build for your headset from the link above and unzip it. You can run 
 3. Draw a cube with your brush hand. Click once to start and release when you're happy with the size and rotation.
 4. The "A" button or trackpad left click will cycle through various snapping angles. Try setting it to 90 to draw shapes level with the ground plane
 5. The panel that opens when you first clicked the button let's you select various shape.
+6. If you want to change the default colours simply add some custom colours at the bottom of the standard colour picker panel.
 
 ### Known Issues with the polyhedra tool
 
