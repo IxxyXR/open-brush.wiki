@@ -53,6 +53,7 @@ Download a build for your headset from the link above and unzip it. You can run 
 1. It's possible to create very complex sketches very quickly. 
 2. There's no control over the color variation of the symmetry strokes.
 3. You can't scale the grids. Instead scale your scene
+4. I haven't added any way to control the colours of the additional strokes yet.
 
 ## How do I get help
 
