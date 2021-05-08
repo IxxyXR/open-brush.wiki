@@ -3,8 +3,8 @@
 ## Experimental Build 1: Symmetry
 
 
-* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/releases/download/v0.4.0/AndyB.Symmetry.Brush.zip.-.SteamVR.-.2021-05-03.zip) 
-* [Oculus Quest](https://github.com/IxxyXR/open-brush/releases/download/v0.4.0/AndyB.Symmetry.Brush.zip.-.Oculus.Quest.-.2021-05-03.zip)
+* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2679166904/artifacts/59066504)
+* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2679166904/artifacts/59066500)
 
 
 ### What does it do? 
