@@ -3,8 +3,9 @@
 ## Experimental Build 1: Symmetry
 
 
-* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2679166904/artifacts/59066504)
-* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2679166904/artifacts/59066500)
+* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2690126603/artifacts/59292518)
+* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2690126603/artifacts/59292514)
+* [Other builds](https://github.com/IxxyXR/open-brush/actions/runs/825014189#artifacts)
 
 
 ### What does it do? 
