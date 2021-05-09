@@ -5,7 +5,7 @@
 
 * [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2690126603/artifacts/59292518)
 * [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2690126603/artifacts/59292514)
-* [Other builds](https://github.com/IxxyXR/open-brush/actions/runs/825014189#artifacts)
+* [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/825014189#artifacts)
 
 
 ### What does it do? 
