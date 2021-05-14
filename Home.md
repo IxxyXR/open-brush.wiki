@@ -2,7 +2,7 @@
 
 1. [Polyhedra and Symmetry](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
-![Polyhedra Tool](images/polyhedra_tool.png) ![Custom Symmetry](images/custom_symmetry.png)
+![Polyhedra Tool](images/polyhedra_tool.png  | width=100) ![Custom Symmetry](images/custom_symmetry.png  | width=100)
 
 2. Open Brush API
 
