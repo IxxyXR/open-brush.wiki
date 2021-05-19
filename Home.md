@@ -2,9 +2,16 @@
 
 1. [Polyhedra and Symmetry](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
-<img src="images/symmetry/polyhedra_tool.png" width="400"> <img src="images/symmetry/custom_symmetry.png" width="400">
+<img src="images/symmetry/polyhedra_tool.png" width="400"> 
+<img src="images/symmetry/custom_symmetry.png" width="400">
 
-2. Open Brush API
+2. [Open Brush API](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
+
+<img src="images/api/buildings_ui.png" width="400"> 
+<img src="images/api/buildings.png" width="400"> 
+<img src="images/api/parametric1.png" width="400"> 
+<img src="images/api/parametric1.gif" width="400"> 
+
 
 3. Color Jitter
 
