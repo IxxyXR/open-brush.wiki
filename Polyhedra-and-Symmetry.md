@@ -1,5 +1,3 @@
-# Andybak's Experimental Open Brush Forks
-
 ## Experimental Build 1: Symmetry
 
 
@@ -10,9 +8,9 @@
 
 ### What does it do? 
 
-![Polyhedra Tool](images/polyhedra_tool.png)
+![Polyhedra Tool](images/symmetry/polyhedra_tool.png)
 
-![Custom Symmetry](images/custom_symmetry.png)
+![Custom Symmetry](images/symmetry/custom_symmetry.png)
 
 Mainly two related things: 
 
