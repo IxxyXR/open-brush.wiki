@@ -37,6 +37,14 @@ TODO
 
 TODO
 
+### How to get help
+
+With a custom build running you can visit:
+
+    localhost:40074/help
+
+and follow links to useful info such as a full list of commands, examples scripts etc
+
 ### Design Notes
 
 I've started a feature branch for a proposed API: https://github.com/ixxyxR/open-brush/tree/features/http-api
