@@ -13,11 +13,13 @@
 <img src="images/api/parametric1.gif" width="400"> 
 
 
-3. Color Jitter
+## Color Jitter
 
-4. Advanced Snapping
+TODO
 
+## Advanced Snapping
 
+TODO
 
 
 
