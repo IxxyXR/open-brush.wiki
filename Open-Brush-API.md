@@ -41,7 +41,7 @@ TODO
 
 With a custom build running you can visit:
 
-    localhost:40074/help
+    http://localhost:40074/help
 
 and follow links to useful info such as a full list of commands, examples scripts etc
 
