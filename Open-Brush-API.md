@@ -59,7 +59,7 @@ You should be able to just paste in URLs and see the results in your headset (or
 
 It's also quite nice to be able to send multiple commands at once so I've gone with using query parameters as key value pairs. 
 
-Commands requiring more than one word to be clear use . as a seperator:
+Commands requiring more than one word to be clear use . as a separator:
 
     http://localhost:40074/api/v1?brush.color=green
 
