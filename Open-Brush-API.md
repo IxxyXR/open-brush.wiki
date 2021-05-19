@@ -27,11 +27,60 @@ Just type a command into the address bar of your browser whilst running one of t
 
 ### How do I use the API from javascript
 
+TODO
 
 ### How about other languages?
 
+TODO
 
 ### Known Issues with the API
+
+TODO
+
+### Design Notes
+
+I've started a feature branch for a proposed API: https://github.com/ixxyxR/open-brush/tree/features/http-api
+
+I'd like to note down some stuff here so people can chime in with their own thoughts.
+
+Open Brush already listens for incoming http requests on port 40074 so it makes sense to reuse that.
+
+I want the API to be simple enough that it can be used directly from the browser address bar without needing to write any javascript.
+
+You should be able to just paste in URLs and see the results in your headset (or on your monitor - another goal is for this to be useful without VR)
+
+It's also quite nice to be able to send multiple commands at once so I've gone with using query parameters as key value pairs. 
+
+Commands requiring more than one word to be clear use . as a seperator:
+
+    http://localhost:40074/api/v1?brush.color=green
+
+API commands that take multiple arguments are handled in ad hoc ways - the convention being a comma separated list:
+
+    http://localhost:40074/api/v1?camera.lookat=0,2,1.5
+
+There's a simple "turtle graphics" system and you can chain commands in a single url:
+
+    http://localhost:40074/api/v1?brush.turn=45&brush.move=1&brush.draw=1.5
+
+It accepts POST as well as GET:  
+
+    <form method="POST" action="http://localhost:40074/api/v1">
+        <label>Turn: <input name="brush.turn" value="45"></label>
+        <label>Move: <input name="brush.move" value="1.5"></label>
+        <label>Draw: <input name="brush.draw" value="2"></label>
+        <button type="submit">Go</button>
+    </form>
+
+I also want to eventually accept some form of JSON. Maybe something like:
+
+    [
+        {'command': 'brush.color', 'params': ['red']},
+        {'command': 'brush.moveto', 'params': [1,2,3]},
+        {'command': 'draw.text', 'params': ['hello']}
+    ]
+
+
 
 ## How do I get help
 
