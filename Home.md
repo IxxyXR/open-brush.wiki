@@ -13,7 +13,7 @@
 <img src="images/api/parametric1.gif" width="400"> 
 
 
-## Color Jitter
+## [Color Jitter](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
 TODO
 
