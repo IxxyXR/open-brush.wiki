@@ -25,17 +25,27 @@ Download a build for your headset from the link above and unzip it. You can run 
 
 Just type a command into the address bar of your browser whilst running one of the builds you've downloaded from this page.
 
+### What commands are available?
+
+Visit http://localhost:40074/help while you've got the custom Open Brush running to access the help
+
 ### How do I use the API from javascript
 
-TODO
+The [help](http://localhost:40074/help) has got some example scripts to look at. 
+
+Here's a simple piece of code to send a single command:
+
+    var xmlHttp = new XMLHttpRequest();
+    xmlHttp.open('GET',  '/api/v1?brush.type=ink', false);
+    xmlHttp.send(null);
 
 ### How about other languages?
 
-TODO
+Any language that can send http requests should work. 
 
 ### Known Issues with the API
 
-TODO
+Currently the brush 'cursor' (or the 'turtle' if you want to think of this as a kind of LOGO system) doesn't store it's full rotation - only it's bearing. 
 
 ### How to get help
 
@@ -46,6 +56,8 @@ With a custom build running you can visit:
 and follow links to useful info such as a full list of commands, examples scripts etc
 
 ### Design Notes
+
+(Some notes I wrote when I was first developing this)
 
 I've started a feature branch for a proposed API: https://github.com/ixxyxR/open-brush/tree/features/http-api
 
