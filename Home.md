@@ -17,11 +17,10 @@
 
 TODO
 
-## Advanced Snapping
+## [Grid and Angle Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
+
+![Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
 TODO
-
-
-
 
 
