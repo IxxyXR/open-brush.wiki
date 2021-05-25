@@ -19,7 +19,7 @@ TODO
 
 ## [Grid and Angle Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
-![Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
+![Snapping](https://media.discordapp.net/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
 
 TODO
 
