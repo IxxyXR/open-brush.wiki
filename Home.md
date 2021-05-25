@@ -2,6 +2,8 @@
 
 ## [Polyhedra and Symmetry](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
+This is basically my other project Polyhydra ( https://andybak.net/polyhydra ) smushed together with Tilt Brush. Create a wide range of geometric forms and use them as the basis for complex mirroring of your brush strokes.
+
 <img src="images/symmetry/polyhedra_tool.png" width="400"> 
 <img src="images/symmetry/custom_symmetry.png" width="400">
 
@@ -10,14 +12,24 @@
 <img src="images/api/buildings_ui.png" width="400"> 
 <img src="images/api/buildings.png" width="400"> 
 <img src="images/api/parametric1.png" width="400"> 
-<img src="images/api/parametric1.gif" width="400"> 
+<img src="images/api/parametric1.gif" width="400">
+
+Create Tilt Brush sketches by sending simple commands from a web browser. Works with any language that can send http requests - including via simple HTML forms. You can even use it without any programming at all by just typing urls into the browser address bar.
+
+It doesn't even need VR. You can create 3D works of art on a desktop machine and export the results without ever putting on a headset.
 
 
 ## [Color Jitter](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
 TODO
 
+A simple yet powerful feature. Adds a small random change to hue, saturation or value every time you paint a stroke. Great for getting a more varied, natural look when you build up forms from lots of brush strokes.
+
 ## [Grid and Angle Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
+
+Selecting and duplicating brush strokes currently doesn't support snapping. This changes that. It also allows snapping to angles other than 90 degrees.
+
+And an entirely new feature is snapping to a grid so you can create regularly spaced duplicates of any selected brush strokes.
 
 ![Snapping](https://media.discordapp.net/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
 
