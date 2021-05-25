@@ -9,15 +9,16 @@ This is basically my other project Polyhydra ( https://andybak.net/polyhydra ) s
 
 ## [Open Brush API](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
-<img src="images/api/buildings_ui.png" width="400"> 
-<img src="images/api/buildings.png" width="400"> 
-<img src="images/api/parametric1.png" width="400"> 
-<img src="images/api/parametric1.gif" width="400">
-
 Create Tilt Brush sketches by sending simple commands from a web browser. Works with any language that can send http requests - including via simple HTML forms. You can even use it without any programming at all by just typing urls into the browser address bar.
 
 It doesn't even need VR. You can create 3D works of art on a desktop machine and export the results without ever putting on a headset.
 
+Contains some cool example scripts showing what's possible. 
+
+<img src="images/api/buildings_ui.png" width="400"> 
+<img src="images/api/buildings.png" width="400"> 
+<img src="images/api/parametric1.png" width="400"> 
+<img src="images/api/parametric1.gif" width="400">
 
 ## [Color Jitter](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
