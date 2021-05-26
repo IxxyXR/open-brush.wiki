@@ -29,7 +29,7 @@ Click the new button on the Labs panel to open the new Snap Settings panel
 
 1. Angle snapping can feel a bit fiddly especially at larger angles. Adding a "shadow" unsnapped copy of the selected strokes would help make it more intuitive
 2. The position snapping grid needs some kind of preview visualisation.
-3. Position snapping is weird and jittery if you scale the canvas away from "human" scale. I think I need to compensate for the offset between the controller and the grab point of the selection but I couldn't get it to work correctly.
+3. Position snapping is weird and jittery especially if you scale the canvas away from "human" scale. I think I need to compensate for the offset between the controller and the grab point of the selection but I couldn't get it to work correctly. It works slightly better if you use angle snap as well as position snapping.
 
 ## How do I get help
 
