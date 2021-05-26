@@ -2,8 +2,8 @@
 
 ![TODO](https://cdn.discordapp.com/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
 
-* [Windows (SteamVR)]()
-* [Oculus Quest]()
+* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2833512714/artifacts/63173203)
+* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2833512714/artifacts/63173197)
 * [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/877921514#artifacts)
 
 
