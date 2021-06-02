@@ -15,7 +15,9 @@
 
 ### What's it good for?
 
-Almost anything! See the command list or the examples:
+Almost anything! See the command list or the examples. These can be accessed via the help as described below.
+
+You can write scripts to modify existing sketches ("change the color of all strokes to a sequence of rainbow hues"), draw entirely new ones ("draw me a landscape based on this satellite data"), automate tasks ("sign my name and export this sketch").
 
 ### How do I install it?
 
@@ -24,6 +26,8 @@ Download a build for your headset from the link above and unzip it. You can run 
 ### What's the simplest way to use the API?
 
 Just type a command into the address bar of your browser whilst running one of the builds you've downloaded from this page.
+
+You can also add html files to your Scripts folder. These can have standard form elements for input and some simple javascript to send commands based on those chosen values to Open Brush.
 
 ### What commands are available?
 
