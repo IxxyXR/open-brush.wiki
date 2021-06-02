@@ -1,9 +1,9 @@
 ## Experimental Build 2: Open Brush API
 
 
-* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303930)
-* [Windows (Non-VR)] (https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303926)
-* [MacOS (Non-VR)] (https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303925)
+* [Windows: SteamVR](https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303930)
+* [Windows: Non-VR] (https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303926)
+* [MacOS: Non-VR] (https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303925)
 * [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303924)
 
 * [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/893763664#artifacts)
@@ -44,6 +44,19 @@ Download a build for your headset from the link above and unzip it.
 Unzip the file that's downloaded and double click on the app itself (currently named "httpapi")
 
 To install the Quest apk use SideQuest: https://uploadvr.com/sideloading-quest-how-to/
+
+### How do I use Open Brush without a headset?
+
+Currently you are rather limited in what you can do and the UI is mostly undocumented. If you just want to use the API then all you really need to know is how to pan the camera to look in different directions. Just hold down Alt (Cmd on a Mac) and drag your mouse in the viewport. Currently there's no controls to move the camera (except via the API) but we plan to add this in soon.
+
+A few other notes on non-VR mode:
+
+1. Left click and drag to draw on the drawing plane (the grid shown in front of you)
+2. Dragging with the right button down will bring the drawing plane nearer or further.
+3. Ctrl+mouse will rotate the drawing plane
+4. Clicking in the game window will capture your mouse cursor. Escape will return full control (so you can interact with Unity etc)
+5. In most cases you can alt+mouse to left or right to view the tool panels and choose tools/brushes with the mouse.
+
 
 ### What's the simplest way to use the API?
 
