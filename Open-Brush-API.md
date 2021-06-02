@@ -8,14 +8,18 @@
 
 ### What does it do? 
 
-Example of a web form for input;
+Example of a web form for input:
+
 <img src="images/api/buildings_ui.png" width="400"> 
 
-Example output from the form shown above;
+Example output from the form shown above:
+
 <img src="images/api/buildings.png" width="400"> 
 
-Some output from other example scripts that are included;
+Some output from other example scripts that are included:
+
 <img src="images/api/parametric1.png" width="400"> 
+
 <img src="images/api/parametric1.gif" width="400"> 
 
 ### What's it good for?
