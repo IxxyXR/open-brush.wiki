@@ -1,14 +1,21 @@
 ## Experimental Build 2: Open Brush API
 
 
-* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2805848345/artifacts/62404442)
-* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2805848345/artifacts/62404436)
-* [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/866906215#artifacts)
+* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303930)
+* [Windows (Non-VR)] (https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303926)
+* [MacOS (Non-VR)] (https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303925)
+* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2876142520/artifacts/64303924)
+
+* [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/893763664#artifacts)
 
 
 ### What does it do? 
 
-Example of a web form for input:
+Allows you to control Open Brush using commands sent from your web browser or a script you write. You can use nearly any programming language or even just type commands into your browser address bar.
+
+It even works on computers that don't support VR. You can create Tilt Brush sketches on a Mac and export them to view in a web browser.
+
+Example of a script that uses a web form for input:
 
 <img src="images/api/buildings_ui.png" width="400"> 
 
@@ -32,7 +39,11 @@ There are commands for features that are currently not exposed in the Open Brush
 
 ### How do I install it?
 
-Download a build for your headset from the link above and unzip it. You can run the Windows exe directly. To install the Quest apk use SideQuest: https://uploadvr.com/sideloading-quest-how-to/
+Download a build for your headset from the link above and unzip it. 
+
+Unzip the file that's downloaded and double click on the app itself (currently named "httpapi")
+
+To install the Quest apk use SideQuest: https://uploadvr.com/sideloading-quest-how-to/
 
 ### What's the simplest way to use the API?
 
