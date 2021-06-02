@@ -28,6 +28,8 @@ Almost anything! See the command list or the examples. These can be accessed via
 
 You can write scripts to modify existing sketches ("change the color of all strokes to a sequence of rainbow hues"), draw entirely new ones ("draw me a landscape based on this satellite data"), automate tasks ("sign my name and export this sketch").
 
+There are commands for features that are currently not exposed in the Open Brush UI such as resizing strokes and adding points to existing strokes.
+
 ### How do I install it?
 
 Download a build for your headset from the link above and unzip it. You can run the Windows exe directly. To install the Quest apk use SideQuest: https://uploadvr.com/sideloading-quest-how-to/
