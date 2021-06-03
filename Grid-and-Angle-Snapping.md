@@ -1,11 +1,10 @@
 ## Experimental Build 4: Grid and Angle Snapping
 
-![TODO](https://cdn.discordapp.com/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
-
 * [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2833512714/artifacts/63173203)
 * [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2833512714/artifacts/63173197)
 * [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/877921514#artifacts)
 
+![TODO](https://cdn.discordapp.com/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
 
 ### What does it do? 
 
@@ -30,6 +29,7 @@ Click the new button on the Labs panel to open the new Snap Settings panel
 1. Angle snapping can feel a bit fiddly especially at larger angles. Adding a "shadow" unsnapped copy of the selected strokes would help make it more intuitive
 2. The position snapping grid needs some kind of preview visualisation.
 3. Position snapping is weird and jittery especially if you scale the canvas away from "human" scale. I think I need to compensate for the offset between the controller and the grab point of the selection but I couldn't get it to work correctly. It works slightly better if you use angle snap as well as position snapping.
+4. There's no control over the snap point. Stuff you draw snap to a point different to where you originally drew them relative to the grid. 
 
 ## How do I get help
 
