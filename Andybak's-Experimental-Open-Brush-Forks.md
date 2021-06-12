@@ -1,5 +1,3 @@
-# Andybak's Experimental Open Brush Forks
-
 Note - I'm maintaining each feature as a separate build as some are probably more viable to merge into the official Open Brush than others (or at least - will be viable sooner).
 
 However - if you want the kitchen sink version with everything included you can download an integration build here: https://github.com/IxxyXR/open-brush/actions/runs/931031877#artifacts
