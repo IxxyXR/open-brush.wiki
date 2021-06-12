@@ -40,6 +40,5 @@ And an entirely new feature is snapping to a grid so you can create regularly sp
 
 ![Snapping](https://media.discordapp.net/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
 
-TODO
 
 
