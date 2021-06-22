@@ -43,7 +43,7 @@ I'm on UK time (currently UTC+1) but I check in fairly regularly.
 
 ### Can I see it in action?
 
-I made a quick video showing an (early stage example)[https://www.youtube.com/watch?v=G3LN3OEPqKQ]
+I made a quick video showing an [early stage example](https://www.youtube.com/watch?v=G3LN3OEPqKQ)
 
 
 
