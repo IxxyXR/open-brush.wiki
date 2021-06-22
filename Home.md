@@ -2,7 +2,7 @@
 
 Note - I'm maintaining each feature as a separate build as some are probably more viable to merge into the official Open Brush than others (or at least - will be viable sooner).
 
-However - if you want the kitchen sink version with everything included you can download an integration build here: https://github.com/IxxyXR/open-brush/actions/runs/949734989#artifacts
+However - if you want the kitchen sink version with everything included you can download an (integration build)[https://github.com/IxxyXR/open-brush/actions/runs/957849062#artifacts] and test out all the features together
 
 That contains all the features mentioned below. In some cases they might intefere with each other to some degree but I'll fix those issues as soon as I spot them.
 
@@ -40,5 +40,9 @@ And an entirely new feature is snapping to a grid so you can create regularly sp
 
 ![Snapping](https://media.discordapp.net/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
 
+## (5. Brush Editing)[https://github.com/IxxyXR/open-brush/wiki/Brush-Editing]
 
+Early preview. Not currently usable in any serious way:
+
+https://www.youtube.com/watch?v=G3LN3OEPqKQ
 
