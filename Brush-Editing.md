@@ -10,8 +10,8 @@ It's an attempt to provide a runtime UI for Tim Aidley's "User Brushes" feature:
 
 See:
 
-# https://docs.google.com/document/d/1tEGN6OjAI7DSIeqWwfdPOAH_APv-33cOEwz_gDdVVe8/edit
-# https://github.com/TimAidley/open-brush/blob/features/simple-brushes/Docs/UserBrushes.md
+* https://docs.google.com/document/d/1tEGN6OjAI7DSIeqWwfdPOAH_APv-33cOEwz_gDdVVe8/edit
+* https://github.com/TimAidley/open-brush/blob/features/simple-brushes/Docs/UserBrushes.md
 
 Currently it:
 
