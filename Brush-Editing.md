@@ -6,7 +6,12 @@ Don't expect much at this stage. As mentioned below it's fairly broken presently
 
 ### What will it do? 
 
-It's an attempt to provide a runtime UI for Tim Aidley's "User Brushes" feature: https://docs.google.com/document/d/1tEGN6OjAI7DSIeqWwfdPOAH_APv-33cOEwz_gDdVVe8/edit
+It's an attempt to provide a runtime UI for Tim Aidley's "User Brushes" feature: 
+
+See:
+
+# https://docs.google.com/document/d/1tEGN6OjAI7DSIeqWwfdPOAH_APv-33cOEwz_gDdVVe8/edit
+# https://github.com/TimAidley/open-brush/blob/features/simple-brushes/Docs/UserBrushes.md
 
 Currently it:
 
