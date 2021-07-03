@@ -1,10 +1,10 @@
 ## Experimental Build 5: Brush Editing
 
-(No builds yet but it is including in the latest integration builds: https://github.com/IxxyXR/open-brush/actions/runs/957849062#artifacts
+Buggy early preview: https://github.com/IxxyXR/open-brush/actions/runs/994363780#artifacts
 
-Don't expect much at this stage. As mentioned below it's fairly broken presently.
+Only tested on PC VR. Not sure if the Quest version works correction
 
-### What will it do? 
+### What does it do? 
 
 It's an attempt to provide a runtime UI for Tim Aidley's "User Brushes" feature: 
 
@@ -16,13 +16,8 @@ See:
 Currently it:
 
 1. Allows you to create a new user brush by duplicating an built-in brush
-2. It exposes (some) shader parameters as sliders and shows a preview stroke changing in realtime as you adjust the sliders
+2. It exposes shader parameters as sliders and shows a preview stroke changing in realtime as you adjust the sliders
 
-Next step will be:
-
-1. Exposing more shader parameters as well as other brush parameters where useful
-2. Saving to the brush.cfg file so that changes persist
-3. Automatically updating existing strokes in the scene
 
 ### What's it good for?
 
