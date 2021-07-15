@@ -1,10 +1,6 @@
 ## Experimental Build 3: Color Jitter
 
-
-* [Windows (SteamVR)](https://github.com/IxxyXR/open-brush/suites/2696414946/artifacts/59411827)
-* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2696414946/artifacts/59411821)
-* [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/827204787#artifacts)
-
+Downloads: https://github.com/IxxyXR/open-brush/wiki/Downloads
 
 ### What does it do? 
 
