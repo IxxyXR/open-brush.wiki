@@ -4,9 +4,15 @@
 
 If you just want to play with new features generally click on the link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
 
-### There's lots of different files on the download link. Which one do I choose?
+When you've decided on a version you'll come to a download page similar to this:
 
 <img src="images/common/downloads.png" width="300"> 
+
+Each line of text is a link to a particular build.
+
+### There's lots of different files on the download link. Which one do I choose?
+
+
 
 You most probably want to pick a build that is "experimental" but not "monoscopic".
 
