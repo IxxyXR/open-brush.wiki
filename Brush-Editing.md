@@ -1,6 +1,6 @@
 ## Experimental Build 5: Brush Editing
 
-Buggy early preview: https://github.com/IxxyXR/open-brush/actions/runs/994363780#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/wiki/Downloads
 
 Only tested on PC VR. Not sure if the Quest version works correction
 
