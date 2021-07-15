@@ -30,6 +30,20 @@ You can write scripts to modify existing sketches ("change the color of all stro
 
 There are commands for features that are currently not exposed in the Open Brush UI such as resizing strokes and adding points to existing strokes.
 
+### Can I run scripts automatically at startup?
+
+Yep. Currently we look for a script in your Scripts folder called "startup.sketchscript"
+
+Each line in this should be a single command. For example:
+
+    load.named=startup.tilt
+    tool.fly
+    viewonly.toggle
+
+This will load a sketch from your Sketch folder called "startup.tilt", switch to fly tool and turn on "viewonly" mode which disables all the panels.
+
+Voila - a way to let people fly around your sketches without being able to modify them.
+
 ### How do I install it?
 
 Download a build for your headset from the link above and unzip it. 
