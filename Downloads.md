@@ -2,17 +2,17 @@
 
 ## Which one do I want?
 
+If you just want to play with new features generally click on the link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
+
+### There's lots of different files on the download link. Which one do I choose?
+
 <img src="images/common/downloads.png" width="300"> 
 
-If you just want to play with new features generally grab the integration build immediately below. If you want to test out a specific feature then grab the build for that feature further down below.
-
-As for which version to use. You usually want to pick a build that is "experimental" but not "monoscopic"
+You most probably want to pick a build that is "experimental" but not "monoscopic".
 
 For PC you want either "Windows Rift Experimental" or "Windows SteamVR Experimental". The former might be slightly better for Rift and Quest users (via Oculus Link). The latter will work for everyone.
 
-For running standalone on a Quest you want "Oculus Quest Experimental"
-
-
+For Quest standalone pick "Oculus Quest Experimental"
 
 ## How do I install it?
 
