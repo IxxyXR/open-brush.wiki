@@ -10,27 +10,36 @@ For PC you want either "Windows Rift Experimental" or "Windows SteamVR Experimen
 
 For running standalone on a Quest you want "Oculus Quest Experimental"
 
+
+
 ## How do I install it?
 
 PC - just unzip and run the exe that's called "OpenBrush-(something)". The something will depend on which build you downloaded.
 
 Quest - Unzip and install the apk file using [SideQuest](https://sidequestvr.com/setup-howto) 
 
-## 0. Integration - the "Kitchen Sink" Build ]
+## 0. Integration - the "Kitchen Sink" Build
 
+https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
 ## [1. Polyhedra and Symmetry](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
+https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
 ## [2. Open Brush API](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
+https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
 ## [3. Color Jitter](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
+https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifacts
 
 ## [4. Grid and Angle Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
+https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
 ## [5. Brush Editing](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
+
+https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts
 
 
