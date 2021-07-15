@@ -1,13 +1,6 @@
 ## Experimental Build 2: Open Brush API
 
-
-* [Windows: SteamVR](https://github.com/IxxyXR/open-brush/suites/2929894118/artifacts/65784977)
-* [Windows: Non-VR] (https://github.com/IxxyXR/open-brush/suites/2929894118/artifacts/65784973)
-* [MacOS: Non-VR] (https://github.com/IxxyXR/open-brush/suites/2929894118/artifacts/65784972)
-* [Oculus Quest](https://github.com/IxxyXR/open-brush/suites/2929894118/artifacts/65784971)
-
-* [(All builds)](https://github.com/IxxyXR/open-brush/actions/runs/914712035#artifacts)
-
+Downloads: https://github.com/IxxyXR/open-brush/wiki/Downloads
 
 ### What does it do? 
 
