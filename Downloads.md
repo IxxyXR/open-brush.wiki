@@ -13,6 +13,8 @@ You most probably want to pick a build that is "experimental" but not "monoscopi
 * For PC you want either "Windows Rift Experimental" or "Windows SteamVR Experimental". The former might be slightly better for Rift and Quest users (via Oculus Link). The latter will work for everyone.
 * For Quest standalone pick "Oculus Quest Experimental"
 
+The only exception is if you're interested in using the API without being in VR. In that case pick a monoscopic build. You can even run Open Brush on MacOS and use it via API scripts!
+
 ## How do I install it?
 
 * PC - just unzip and run the exe that's called "OpenBrush-(something)". The something will depend on which build you downloaded.
