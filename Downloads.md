@@ -1,5 +1,24 @@
 # Downloads
 
+## Which one do I want?
+
+If you just want to play grab the integration build.
+
+As for which version to use. You usually want to pick a build that is "experimental" but not "monoscopic"
+
+For PC you want either "Windows Rift Experimental" or "Windows SteamVR Experimental". The former might be slightly better for Rift and Quest users (via Oculus Link). The latter will work for everyone.
+
+For running standalone on a Quest you want "Oculus Quest Experimental"
+
+## How do I install it?
+
+PC - just unzip and run the exe that's called "OpenBrush-(something)". The something will depend on which build you downloaded.
+
+Quest - Unzip and install the apk file using [SideQuest](https://sidequestvr.com/setup-howto) 
+
+## 0. Integration - the "Kitchen Sink" Build ]
+
+
 ## [1. Polyhedra and Symmetry](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
 
