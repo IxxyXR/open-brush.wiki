@@ -32,7 +32,7 @@ There are commands for features that are currently not exposed in the Open Brush
 
 ### Can I run scripts automatically at startup?
 
-Yep. Currently we look for a script in your Scripts folder called "startup.sketchscript"
+Yep. Currently, the app will look for a script in your Scripts folder called "startup.sketchscript"
 
 Each line in this should be a single command. For example:
 
