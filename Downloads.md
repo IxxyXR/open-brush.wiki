@@ -2,6 +2,8 @@
 
 ## Which one do I want?
 
+<img src="images/common/downloads.png" width="300"> 
+
 If you just want to play with new features generally grab the integration build immediately below. If you want to test out a specific feature then grab the build for that feature further down below.
 
 As for which version to use. You usually want to pick a build that is "experimental" but not "monoscopic"
