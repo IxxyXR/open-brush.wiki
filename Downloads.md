@@ -10,15 +10,13 @@ If you just want to play with new features generally click on the link underneat
 
 You most probably want to pick a build that is "experimental" but not "monoscopic".
 
-For PC you want either "Windows Rift Experimental" or "Windows SteamVR Experimental". The former might be slightly better for Rift and Quest users (via Oculus Link). The latter will work for everyone.
-
-For Quest standalone pick "Oculus Quest Experimental"
+* For PC you want either "Windows Rift Experimental" or "Windows SteamVR Experimental". The former might be slightly better for Rift and Quest users (via Oculus Link). The latter will work for everyone.
+* For Quest standalone pick "Oculus Quest Experimental"
 
 ## How do I install it?
 
-PC - just unzip and run the exe that's called "OpenBrush-(something)". The something will depend on which build you downloaded.
-
-Quest - Unzip and install the apk file using [SideQuest](https://sidequestvr.com/setup-howto) 
+* PC - just unzip and run the exe that's called "OpenBrush-(something)". The something will depend on which build you downloaded.
+* Quest - Unzip and install the apk file using [SideQuest](https://sidequestvr.com/setup-howto) 
 
 ## 0. Integration - the "Kitchen Sink" Build
 
