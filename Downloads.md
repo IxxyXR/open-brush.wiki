@@ -32,23 +32,28 @@ Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifact
 
 ## 1. Polyhedra and Symmetry
 [More info](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
+
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
 ## 2. Open Brush API
 [More info](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
+
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
 ## 3. Color Jitter
 [More info]
 (https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
+
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifactsa
 
 ## 4. Grid and Angle Snapping
 [More info](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
+
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
 ## 5. Brush Editing
 [More info](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
+
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts
 
 
