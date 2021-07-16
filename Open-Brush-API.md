@@ -46,6 +46,12 @@ Each line in this file is a single command that Open Brush will run when you ope
 
 This will load a sketch from your Sketch folder called "startup.tilt", switch to fly tool and turn on "viewonly" mode which disables all the panels.
 
+If you want to distribute a sketch without people having access to the original .tilt file then you could change this slightly. Instead of loading a sketch, load an exported version of your sketch. For example, export your sketch and rename it to mysketch.glb. Place it in your Media Libary/Models folder and use this startup script:
+
+    import.model=mysketch.glb
+    tool.fly
+    viewonly.toggle
+
 Voila - a way to let people fly around your sketches without being able to modify them.
 
 ### How do I install it?
