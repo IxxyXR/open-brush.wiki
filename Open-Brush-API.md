@@ -32,9 +32,13 @@ There are commands for features that are currently not exposed in the Open Brush
 
 ### Can I run scripts automatically at startup?
 
-Yep. Currently, the app will look for a script in your Scripts folder called "startup.sketchscript"
+Yep. All you need to do is to create a text file called "startup.sketchscript"
 
-Each line in this should be a single command. For example:
+Make sure the file extension is .sketchscipt and not .txt
+
+Place this file in your Open Brush folder inside your user documents folder. It should go into the "Scripts" subfolder.
+
+Each line in this file is a single command that Open Brush will run when you open it. For example:
 
     load.named=startup.tilt
     tool.fly
