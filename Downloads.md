@@ -2,7 +2,9 @@
 
 ## Which one do I want?
 
-If you just want to play with new features generally click on the link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
+Scroll down for download links - but read this to help understand which one to pick.
+
+If you just want to play with new features generally click on the download link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
 
 When you've decided on a version you'll come to a download page similar to this:
 
