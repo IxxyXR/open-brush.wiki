@@ -13,7 +13,6 @@ On to the features.
 This is basically my other project Polyhydra ( https://andybak.net/polyhydra ) smushed together with Tilt Brush. Create a wide range of geometric forms and use them as the basis for complex mirroring of your brush strokes.
 
 <img src="images/symmetry/polyhedra_tool.png" width="400"> 
-<img src="images/symmetry/custom_symmetry.png" width="400">
 
 [more info and download](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
@@ -25,10 +24,7 @@ It doesn't even need VR. You can create 3D works of art on a desktop machine and
 
 Contains some cool example scripts showing what's possible. 
 
-<img src="images/api/buildings_ui.png" width="400"> 
-<img src="images/api/buildings.png" width="400"> 
 <img src="images/api/parametric1.png" width="400"> 
-<img src="images/api/parametric1.gif" width="400">
 
 [more info and download](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
