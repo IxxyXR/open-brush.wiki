@@ -30,23 +30,23 @@ The only exception is if you're interested in using the API without being in VR.
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
-## 1. Polyhedra and Symmetry [More info](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
+## 1. Polyhedra and Symmetry [ more info...](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
-## 2. Open Brush API [More info](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
+## 2. Open Brush API [ more info...](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
-## 3. Color Jitter [More info](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
+## 3. Color Jitter [ more info...](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifacts
 
-## 4. Grid and Angle Snapping [More info](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
+## 4. Grid and Angle Snapping [ more info...](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
-## 5. Brush Editing [More info](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
+## 5. Brush Editing [ more info...](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts
 
