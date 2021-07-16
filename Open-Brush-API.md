@@ -26,15 +26,15 @@ Some output from other example scripts that are included:
 
 Almost anything! See the command list or the examples. These can be accessed via the help as described below.
 
-You can write scripts to modify existing sketches ("change the color of all strokes to a sequence of rainbow hues"), draw entirely new ones ("draw me a landscape based on this satellite data"), automate tasks ("sign my name and export this sketch").
+You can write scripts to modify existing sketches ("change the color of all strokes to a sequence of rainbow hues"), draw entirely new ones ("draw me a landscape based on this satellite data"), automate tasks ("sign my name and export this sketch"), automatically import a directory full of 3d models and distribute them around your scene, draw fractals or complicated geometry and whatever else you can think of.
 
-There are commands for features that are currently not exposed in the Open Brush UI such as resizing strokes and adding points to existing strokes.
+There are commands for features that are currently not exposed in the Open Brush UI such as resizing strokes and adding points to existing strokes. The example scripts should give you plenty of ideas.
 
 ### Can I run scripts automatically at startup?
 
 Yep. All you need to do is to create a text file called "startup.sketchscript"
 
-Make sure the file extension is .sketchscipt and not .txt
+Make sure the file extension is .sketchscript and not .txt
 
 Place this file in your Open Brush folder inside your user documents folder. It should go into the "Scripts" subfolder in your Open Brush folder
 
