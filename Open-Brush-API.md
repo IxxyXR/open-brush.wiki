@@ -36,7 +36,9 @@ Yep. All you need to do is to create a text file called "startup.sketchscript"
 
 Make sure the file extension is .sketchscipt and not .txt
 
-Place this file in your Open Brush folder inside your user documents folder. It should go into the "Scripts" subfolder.
+Place this file in your Open Brush folder inside your user documents folder. It should go into the "Scripts" subfolder in your Open Brush folder
+
+(Usually in C:\Users\[your user name]\Documents\Open Brush - This folder is created automatically the first time you launch the API build but you can create it yourself as well)
 
 Each line in this file is a single command that Open Brush will run when you open it. For example:
 
