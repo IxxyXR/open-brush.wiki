@@ -28,26 +28,26 @@ The only exception is if you're interested in using the API without being in VR.
 
 ## 0. Integration - the "Kitchen Sink" Build
 
-https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
-## [1. Polyhedra and Symmetry](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
+## 1. Polyhedra and Symmetry [More info](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
-https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
-## [2. Open Brush API](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
+## 2. Open Brush API [More info](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
-https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
-## [3. Color Jitter](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
+## 3. Color Jitter [More info](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
-https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifacts
 
-## [4. Grid and Angle Snapping](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
+## 4. Grid and Angle Snapping [More info](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
-https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
 
-## [5. Brush Editing](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
+## 5. Brush Editing [More info](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
 
-https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts
 
 
