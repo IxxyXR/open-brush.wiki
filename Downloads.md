@@ -1,8 +1,10 @@
 # Downloads
 
-## Which one do I want?
+Scroll down for download links...
 
-Scroll down for download links - but read this to help understand which one to pick.
+But read on to help understand which one to pick.
+
+## Which one do I want?
 
 If you just want to play with new features generally click on the download link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
 
