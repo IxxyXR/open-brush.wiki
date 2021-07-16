@@ -41,8 +41,7 @@ Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifact
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
 
 ## 3. Color Jitter
-[More info]
-(https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
+[More info](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
 Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifactsa
 
