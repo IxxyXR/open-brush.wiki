@@ -40,7 +40,7 @@ Selecting and duplicating brush strokes currently doesn't support snapping. This
 
 And an entirely new feature is snapping to a grid so you can create regularly spaced duplicates of any selected brush strokes.
 
-![Snapping](https://media.discordapp.net/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif)
+<img src="https://media.discordapp.net/attachments/804251582715265034/846812293177933894/2021-05-25_19-06-31.gif" width="400"> 
 
 [more info and download](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
