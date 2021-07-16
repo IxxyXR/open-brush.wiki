@@ -83,7 +83,11 @@ You can also add html files to your Scripts folder. These can have standard form
 
 ### What commands are available?
 
-Visit http://localhost:40074/help while you've got the custom Open Brush running to access the help
+Visit http://localhost:40074/help while you've got the custom Open Brush running to access the help. 
+
+A full list of commands can be viewed by going to http://localhost:40074/help/commands
+
+Each command has a "try it" link that will open a new browser tab with an example of the command in the address bar. 
 
 ### How do I use the API from javascript
 
