@@ -2,7 +2,7 @@
 
 [API Docs](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
-(This page was generated from the output directly from Open Brush API server. It's not always totally up to date. When you're running Open Brush then use the live commands list you get from http://localhost:40074/help/commands as that will always be current)
+_(This page was generated from the output directly from Open Brush API server. It's not always totally up to date. When you're running Open Brush then use the live commands list you get from http://localhost:40074/help/commands as that will always be current)_
 
 To run commands a request to this url with http://localhost:40074/api/v1?
 
