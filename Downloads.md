@@ -16,7 +16,7 @@ Sorry about this. It's more work for me to download and reupload them somewhere 
 If you just want to play with new features generally click on the download link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
 
 
-### There's lots of different files on the download link. Which one do I choose?
+### I've chosen a feature. Which file do I download?
 
 When you've decided on a feature and clicked on the download link you'll come to a download page similar to this:
 
