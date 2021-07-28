@@ -4,7 +4,7 @@ Scroll down for download links...
 
 But read on to help understand which one to pick.
 
-## You need to login to Github for the download links to work!
+### NOTE! You need to login to Github for the download links to work
 
 Sorry about this. It's more work for me to download and reupload them somewhere else every time I do a build - which is sometimes several times a day.
 
