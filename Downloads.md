@@ -4,6 +4,10 @@ Scroll down for download links...
 
 But read on to help understand which one to pick.
 
+## You need to login to Github for the download links to work!
+
+Sorry about this. It's more work for me to download and reupload them somewhere else every time I do a build - which is sometimes several times a day.
+
 ## Which one do I want?
 
 If you just want to play with new features generally click on the download link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
@@ -37,26 +41,26 @@ Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1037674150#artifact
 ## 1. Polyhedra and Symmetry
 [More info](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts (login to Github first)
 
 ## 2. Open Brush API
 [More info](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts (login to Github first)
 
 ## 3. Color Jitter
 [More info](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifactsa
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033557821#artifactsa (login to Github first)
 
 ## 4. Grid and Angle Snapping
 [More info](https://github.com/IxxyXR/open-brush/wiki/Grid-and-Angle-Snapping)
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifacts (login to Github first)
 
 ## 5. Brush Editing
 [More info](https://github.com/IxxyXR/open-brush/wiki/Brush-Editing)
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033536015#artifacts (login to Github first)
 
 
