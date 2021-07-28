@@ -8,7 +8,7 @@ But read on to help understand which one to pick.
 
 Sorry about this. It's more work for me to download and reupload them somewhere else every time I do a build - which is sometimes several times a day.
 
-## Which one do I want?
+## How do I download a build?
 
 1. Pick which feature you want. (Or pick the "integration" version that has all the features)
 2. Pick the correct download for your device
