@@ -10,17 +10,19 @@ Sorry about this. It's more work for me to download and reupload them somewhere 
 
 ## Which one do I want?
 
+1. Pick which feature you want. (Or pick the "integration" version that has all the features)
+2. Pick the correct download for your device
+
 If you just want to play with new features generally click on the download link underneath "Integration Build" below. If you want to test out a specific feature then grab the build for that feature lower down.
 
-When you've decided on a version you'll come to a download page similar to this:
+
+### There's lots of different files on the download link. Which one do I choose?
+
+When you've decided on a feature and clicked on the download link you'll come to a download page similar to this:
 
 <img src="images/common/downloads.png" width="300"> 
 
 Each line of text is a link to a particular build.
-
-### There's lots of different files on the download link. Which one do I choose?
-
-
 
 You most probably want to pick a build that is "experimental" but not "monoscopic".
 
