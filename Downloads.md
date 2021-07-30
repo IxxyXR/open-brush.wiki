@@ -38,7 +38,7 @@ The only exception is if you're interested in using the API without being in VR.
 
 ## All Features in one: the "Kitchen Sink" Build
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1037674150#artifacts
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1037676207#artifacts
 
 ## Feature Build 1: Polyhedra and Symmetry
 [More info](https://github.com/IxxyXR/open-brush/wiki/Polyhedra-and-Symmetry)
