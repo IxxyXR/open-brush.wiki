@@ -1,4 +1,4 @@
-# My Experimental Open Brush features
+# Open Brush Experimental Feature Branches
 
 Note - I'm maintaining each feature as a separate build as some are probably more viable to merge into the official Open Brush than others (or at least - will be viable sooner).
 
