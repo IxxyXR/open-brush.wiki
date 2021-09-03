@@ -4,6 +4,8 @@
 
 _(This page was generated from the output directly from Open Brush API server. It's not always totally up to date. When you're running Open Brush then use the live commands list you get from http://localhost:40074/help/commands as that will always be current)_
 
+_(The "Try It" links assume that a version of Open Brush with API support is currently running on this computer)_
+
 To run commands a request to this url with http://localhost:40074/api/v1?
 
 Commands are querystring parameters: commandname=parameters
