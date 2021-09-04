@@ -48,7 +48,7 @@ Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033562436#artifact
 ## Feature Build 2: Open Brush API
 [More info](https://github.com/IxxyXR/open-brush/wiki/Open-Brush-API)
 
-Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1033439848#artifacts (login to Github first)
+Downloads: https://github.com/IxxyXR/open-brush/actions/runs/1198476034#artifacts (login to Github first)
 
 ## Feature Build 3: Color Jitter
 [More info](https://github.com/IxxyXR/open-brush/wiki/Color-Jitter)
