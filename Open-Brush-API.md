@@ -77,7 +77,7 @@ Defaults:
       "EnableApiCorsHeaders": false
     },
 
-These two settings are for security but you may want to enable them if you want to control Open Brush remotely. 
+These two settings are for security and default to "false" but you may want to set them both to "true" if you want to control Open Brush remotely. 
 
 EnableApiRemoteCalls - by default the API only accept commands from the same machine that is running Open Brush. Set this to true to allow API commands to be sent from other computers. In most cases this will only be machines on the same local network. You will need to configure your router to accept connections on port 40074 if you want to accept commands from remote devices as well. Apps such as ngrok or localtunnel can make this simpler to set up.
 
