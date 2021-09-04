@@ -66,6 +66,25 @@ Unzip the file that's downloaded and double click on the app itself (currently n
 
 To install the Quest apk use SideQuest: https://uploadvr.com/sideloading-quest-how-to/
 
+### How do I configure it
+
+There are two new settings you can change in your main Open Brush.cfg Both belong in the "flags" section of the config file
+
+Defaults:
+
+    "Flags": {
+      "EnableApiRemoteCalls": false,
+      "EnableApiCorsHeaders": false
+    },
+
+These two settings are for security but you may want to enable them if you want to control Open Brush remotely. 
+
+EnableApiRemoteCalls - by default the API only accept commands from the same machine that is running Open Brush. Set this to true to allow API commands to be sent from other computers. In most cases this will only be machines on the same local network. You will need to configure your router to accept connections on port 40074 if you want to accept commands from remote devices as well. Apps such as ngrok or localtunnel can make this simpler to set up.
+
+EnableApiCorsHeaders: By default browsers are blocked from sending commands via javascript to another domain. Setting this to true will relax that restriction.
+
+
+
 ### How do I use Open Brush without a headset?
 
 Currently you are rather limited in what you can do and the UI is mostly undocumented. If you just want to use the API then all you really need to know is how to pan the camera to look in different directions. Just hold down Alt (Cmd on a Mac) and drag your mouse in the viewport. Currently there's no controls to move the camera (except via the API) but we plan to add this in soon.
