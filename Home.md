@@ -1,1 +1,1 @@
-Docs for these branches have moved to: https://docs.openbrush.app/alternate-and-experimental-builds/experimental-builds
+Docs for these branches have moved to: https://docs.openbrush.app/alternate-and-experimental-builds
